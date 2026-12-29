@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Sabir Tractor",
+    "slug": "sabir-tractor-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.sabirtractor.khataapp",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "113ea102-69b4-4726-a990-e73d98d25a8c"
+      }
+    }
+  }
+}
